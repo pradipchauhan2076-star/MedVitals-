@@ -1,0 +1,6 @@
+{
+  "name": "MedVitals Blueprint",
+  "description": "Comprehensive technical architecture blueprint, database schema, and interactive simulation suite for MedVitals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
